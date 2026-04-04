@@ -179,3 +179,29 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# --- Pastas de backup e versões ---
+BKP_VERSAO_*/
+COPIA_VERS_EM_CURSO/
+*.bak
+*.backup
+*~
+
+# --- Arquivos temporários Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# --- IDE e editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Windows ---
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
